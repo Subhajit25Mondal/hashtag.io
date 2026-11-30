@@ -16,6 +16,7 @@
 <?php
   if ($universal->isLoggedIn() == false) {
     header('Location:'. DIR .'/welcome');
+    exit;
   }
   $session = $_SESSION['id'];
   $get_id = $_GET['post'];
